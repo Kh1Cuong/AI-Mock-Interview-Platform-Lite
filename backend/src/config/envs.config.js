@@ -1,6 +1,6 @@
 import "dotenv/config";
 
-const requiredEnvVars = ["PORT", "MONGODB_URI", "SALTROUNDS"];
+const requiredEnvVars = ["PORT", "MONGODB_URI", "SALTROUNDS", "CLIENT_URL"];
 
 for (const envVar of requiredEnvVars) {
   if (!process.env[envVar]) {
@@ -13,4 +13,5 @@ export const envs = {
   port: Number(process.env.PORT) || 3000,
   mongoDBUri: String(process.env.MONGODB_URI),
   saltrounds: Number(process.env.SALTROUNDS) || 10,
+  clientUrl: String(process.env.CLIENT_URL),
 };
